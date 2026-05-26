@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disertasi Kompetensi Peradilan Agama - Ultra Luxury Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --maroon-dark: #2B060A;
+            --maroon-royal: #4A1017;
+            --gold-base: #D4AF37;
+            --gold-champagne: #F3E5AB;
+            --text-light: #F8F9FA;
+            --text-muted: #CBD5E1;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(212, 175, 55, 0.25);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: #120204; display: grid; gap: 50px; padding: 60px 0; place-items: center; }
+
+        .slide-container {
+            width: 1280px; height: 720px;
+            background: linear-gradient(135deg, var(--maroon-dark) 0%, #1A0306 100%);
+            color: var(--text-light);
+            display: flex; flex-direction: column;
+            font-family: 'Montserrat', sans-serif;
+            position: relative; overflow: hidden;
+            box-shadow: 0 50px 120px rgba(0,0,0,0.9);
+            padding: 80px;
+            border: 1px solid var(--glass-border);
+        }
+
+        /* Border Ornamen Sudut Klasik Mewah */
+        .slide-container::before {
+            content: ''; position: absolute; top: 20px; left: 20px; right: 20px; bottom: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.15); pointer-events: none; z-index: 1;
+        }
+
+        /* JUDUL SLIDE PREMIUM */
+        .slide-title {
+            font-family: 'Cinzel', serif; font-size: 38px; font-weight: 700; color: var(--gold-base);
+            margin-bottom: 45px; text-transform: uppercase; letter-spacing: 4px;
+            border-bottom: 2px solid var(--gold-base); padding-bottom: 15px; width: 100%;
+            position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center;
+        }
+        .slide-title span.slide-num { font-size: 20px; font-family: 'Montserrat'; color: rgba(212, 175, 55, 0.5); letter-spacing: 1px; }
+
+        .content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; position: relative; z-index: 2; }
+
+        /* TYPOGRAPHY ADVANCED */
+        h1, h2, h3 { font-family: 'Cinzel', serif; margin: 0; }
+        p, li, td, th { font-weight: 300; line-height: 1.7; font-size: 16px; }
+        strong { font-weight: 600; color: var(--gold-champagne); }
+
+        /* LAYOUTS */
+        .title-layout { text-align: center; justify-content: center; height: 100%; display: flex; flex-direction: column; align-items: center; }
+        .title-layout h1 { font-size: 54px; color: var(--gold-champagne); line-height: 1.2; margin-bottom: 30px; letter-spacing: 2px; }
+        .title-layout .subtitle { font-size: 16px; letter-spacing: 10px; text-transform: uppercase; color: var(--gold-base); margin-bottom: 50px; font-weight: 500; }
+        .title-layout .academic-badge { 
+            border: 1px solid var(--gold-base); padding: 25px 50px; background: rgba(74, 16, 23, 0.4);
+            box-shadow: inset 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+
+        .section-title-layout { text-align: center; height: 100%; justify-content: center; display: flex; flex-direction: column; align-items: center; }
+        .section-title-layout h2 { font-size: 60px; color: var(--gold-base); letter-spacing: 6px; }
+        .section-title-layout p { font-size: 18px; color: var(--text-muted); letter-spacing: 4px; text-transform: uppercase; margin-top: 15px; }
+        .section-title-layout .ornament { width: 150px; height: 1px; background: var(--gold-base); margin: 35px 0; position: relative; }
+        .section-title-layout .ornament::after { content: '♦'; position: absolute; top: -9px; left: 50%; transform: translateX(-50%); background: #1A0306; padding: 0 10px; color: var(--gold-base); }
+
+        .two-column { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; width: 100%; align-items: center; }
+        
+        /* CARD-BASED GRID (DENSE INFO) */
+        .dense-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; width: 100%; }
+        .legal-card { 
+            background: var(--glass-bg); border-left: 3px solid var(--gold-base); border-top: 1px solid var(--glass-border);
+            border-right: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);
+            padding: 30px; position: relative; transition: all 0.3s;
+        }
+        .legal-card h3 { color: var(--gold-champagne); margin-bottom: 12px; font-size: 20px; letter-spacing: 1px; }
+        .legal-card p { font-size: 14px; color: var(--text-muted); }
+
+        .image-frame { border: 1px solid var(--gold-base); padding: 12px; background: rgba(0,0,0,0.5); height: 410px; width: 100%; box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
+        .image-frame img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(20%) sepia(15%); }
+
+        /* LIST DOKTRINAL */
+        .doctrinal-list { list-style: none; }
+        .doctrinal-list li { position: relative; padding-left: 45px; margin-bottom: 22px; font-size: 16px; color: var(--text-muted); }
+        .doctrinal-list li::before { 
+            content: '\2014'; position: absolute; left: 0; color: var(--gold-base); font-weight: bold; font-size: 20px; line-height: 1;
+        }
+
+        /* STRUKTUR TABEL PREMIUM */
+        .table-frame { width: 100%; overflow: hidden; border: 1px solid var(--glass-border); box-shadow: 0 15px 30px rgba(0,0,0,0.4); }
+        table { width: 100%; border-collapse: collapse; text-align: left; }
+        th { background: rgba(74, 16, 23, 0.8); color: var(--gold-champagne); padding: 22px; font-size: 14px; font-family: 'Cinzel', serif; letter-spacing: 2px; border-bottom: 2px solid var(--gold-base); }
+        td { padding: 18px 22px; border-bottom: 1px solid rgba(212, 175, 55, 0.1); color: var(--text-light); font-size: 14px; background: rgba(255,255,255,0.01); }
+        tr:nth-child(even) td { background: rgba(212, 175, 55, 0.02); }
+
+        /* ASAS HIGHLIGHTS */
+        .asas-box { display: flex; gap: 40px; align-items: stretch; width: 100%; }
+        .asas-badge { flex: 0 0 260px; background: rgba(74, 16, 23, 0.6); border: 1px solid var(--gold-base); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30px; }
+        .asas-badge .latin { font-family: 'Cinzel', serif; font-size: 24px; color: var(--gold-champagne); font-style: italic; }
+        .asas-badge .indonesian { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; margin-top: 10px; color: var(--text-muted); }
+
+        /* BLEED RIGHT LAYOUT STYLE */
+        .slide-container.bleed-layout { display: grid; grid-template-columns: 55% 45%; padding: 0; }
+        .bleed-layout .side-content { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: center; }
+        .bleed-layout .side-image { height: 100%; border-left: 1px solid var(--gold-base); position: relative; }
+        .bleed-layout .side-image img { width: 100%; height: 100%; object-fit: cover; }
+        .bleed-layout .side-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,3,6,0.8) 0%, transparent 40%); }
+
+        .timeline-container { display: flex; justify-content: space-between; position: relative; margin-top: 40px; }
+        .timeline-bar { position: absolute; top: 20px; left: 0; width: 100%; height: 1px; background: var(--gold-base); opacity: 0.4; }
+        .timeline-node { width: 22%; position: relative; z-index: 2; text-align: center; }
+        .timeline-point { width: 40px; height: 40px; background: var(--maroon-dark); border: 2px solid var(--gold-base); box-shadow: 0 0 15px rgba(212,175,55,0.4); margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; font-family: 'Cinzel'; font-size: 12px; color: var(--gold-champagne); }
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: COVER -->
+<div class="slide-container" id="slide1">
+    <div class="title-layout">
+        <p class="subtitle">Disertasi Hukum Acara Peradilan Agama</p>
+        <h1>Kompetensi & Wewenang Absolut<br>Lembaga Peradilan Agama</h1>
+        <div class="academic-badge">
+            <p style="font-size: 16px; font-weight: 400; letter-spacing: 3px; color: var(--gold-champagne);">DISUSUN OLEH KELOMPOK</p>
+            <p style="font-size: 18px; font-weight: 500; margin-top: 5px; color: #fff;">AZHAR AULIA RACHMAT & MUHAMMAD RIZKI</p>
+            <p style="font-size: 12px; color: var(--text-muted); margin-top: 15px; letter-spacing: 2px;">FAKULTAS HUKUM</p>
+            <p style="font-size: 12px; color: var(--text-muted); margin-top: 15px; letter-spacing: 2px;">UNIVERSITAS ISLAM NUSANTARA</p>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 2: SECTION 1 -->
+<div class="slide-container" id="slide2">
+    <div class="section-title-layout">
+        <p>Bagian Pertama</p>
+        <h2>Konstruksi Teoretis</h2>
+        <div class="ornament"></div>
+        <p style="font-size: 14px; color: var(--gold-base);">Kedudukan Peradilan Agama dalam Konstitusi</p>
+    </div>
+</div>
+
+<!-- SLIDE 3: URGENSI & PREMIS DASAR -->
+<div class="slide-container" id="slide3">
+    <h2 class="slide-title">Eksistensi Yuridis Peradilan Agama<span class="slide-num">03</span></h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p style="font-size: 20px; color: var(--gold-champagne); margin-bottom: 25px; font-style: italic;">
+                    "Peradilan Agama bukan sekadar subsistem kekuasaan kehakiman, melainkan manifestasi perlindungan hukum bagi penganut hukum Islam di Indonesia."
+                </p>
+                <ul class="doctrinal-list">
+                    <li><strong>Amanat Konstitusional:</strong> Berakar kuat pada Pasal 24 UUD 1945 jo. Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman.</li>
+                    <li><strong>Keadilan Substansial:</strong> Didirikan untuk mengakomodasi penegakan hukum materiil Islam secara formal, prosedural, dan mengikat.</li>
+                    <li><strong>Pencegahan Cacat Prosedural:</strong> Penegasan batas wewenang mencegah timbulnya tuntutan pembatalan putusan demi hukum akibat melampaui yurisdiksi.</li>
+                </ul>
+            </div>
+            <div class="image-frame">
+                <img src="https://storage.googleapis.com/arsitagx-master/img-large/48555/31113/pt-cle-kontraktor-sukses-kantor-pengadilan-tinggi-tata-usaha-negara-surabaya1712059499-l.png" alt="Interior Pengadilan Klasik Mewah">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 4: DOCKTRINE DEFINITION -->
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Doktrin Dasar Kompetensi<span class="slide-num">04</span></h2>
+    <div class="content-area">
+        <div class="dense-grid">
+            <div class="legal-card">
+                <h3>Kewenangan Atributif</h3>
+                <p>Kekuasaan mengadili yang lahir langsung dari atribusi undang-undang. Bersifat melekat dan tidak dapat dialihkan atau disimpangi oleh kehendak para pihak yang berperkara (Kesepakatan tidak dapat menciptakan yurisdiksi baru).</p>
+            </div>
+            <div class="legal-card">
+                <h3>Kepastian Hukum Formil</h3>
+                <p>Menjamin asas ketertiban beracara (Order of Court). Validitas absolut dari seluruh proses litigasi sangat bergantung pada keabsahan awal penentuan pengadilan yang berwenang memeriksa sengketa.</p>
+            </div>
+            <div class="legal-card">
+                <h3>Error in Forum Prevention</h3>
+                <p>Doktrin pencegahan kekeliruan pemilihan lembaga peradilan. Jika terjadi kesalahan penyerahan berkas gugatan, hakim secara ex-officio wajib menyatakan diri tidak berwenang mengadili perkara tersebut.</p>
+            </div>
+            <div class="legal-card">
+                <h3>Asas Persona Beragama Islam</h3>
+                <p>Keterikatan subjek hukum syariah. Hukum Acara Peradilan Agama menegaskan batas demarkasi subjek hukum individu yang tunduk pada yurisdiksi ini didasarkan pada asas keislaman saat sengketa timbul.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 5: SECTION 2 -->
+<div class="slide-container" id="slide5">
+    <div class="section-title-layout">
+        <p>Bagian Kedua</p>
+        <h2>Kompetensi Relatif</h2>
+        <div class="ornament"></div>
+        <p style="font-size: 14px; color: var(--gold-base);">Yurisdiksi Wilayah & Hukum Beracara</p>
+    </div>
+</div>
+
+<!-- SLIDE 6: DETAIL RELATIF -->
+<div class="slide-container" id="slide6">
+    <h2 class="slide-title">Kompetensi Relatif (Relative Competentie)<span class="slide-num">06</span></h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p style="margin-bottom: 20px;">Kompetensi relatif mengatur batas kewenangan mengadili antar pengadilan yang <strong>sejenis</strong>, dibatasi oleh batasan administrasi wilayah hukum (*distrik yurisdiksi*).</p>
+                <p style="margin-bottom: 25px;">Rujukan mendasar beracara diatur secara rigid di dalam ketentuan <strong>Pasal 118 HIR (Herkende Inlandsch Reglement)</strong> atau <strong>Pasal 142 R.Bg (Reglement tot Regeling van das Rechtswezen in de Gewesten Buiten Java en Madoera)</strong>.</p>
+                <div class="legal-card" style="border-left: 3px solid var(--gold-champagne);">
+                    <p style="font-style: italic; color: #fff;">"Wilayah hukum Pengadilan Agama ditentukan secara konstitusional berdasarkan keputusan Presiden RI, umumnya mencakup wilayah Kabupaten atau Kota."</p>
+                </div>
+            </div>
+            <div class="image-frame">
+                <img src="https://begandring.com/wp-content/uploads/2022/12/Gedung-Pengadilan-Tinggi.jpg" alt="Arsitektur Pengadilan Klasik">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 7: ASAS ACTOR SEQUITOR -->
+<div class="slide-container" id="slide7">
+    <h2 class="slide-title">Pengecualian & Asas Hukum Relatif<span class="slide-num">07</span></h2>
+    <div class="content-area">
+        <div class="asas-box" style="margin-bottom: 35px;">
+            <div class="asas-badge">
+                <div class="latin">Actor Sequitur<br>Forum Rei</div>
+                <div class="indonesian">Asas Pokok Beracara</div>
+            </div>
+            <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+                <p>Prinsip absolut hukum acara perdata yang mewajibkan Penggugat untuk mengajukan gugatannya ke <strong>Pengadilan Agama tempat kediaman hukum Tergugat</strong> berada.</p>
+            </div>
+        </div>
+        
+        <div class="dense-grid">
+            <div class="legal-card" style="padding: 20px;">
+                <h3 style="font-size: 16px;">Tergugat Jamak (>1 Orang)</h3>
+                <p>Jika Tergugat terdiri dari beberapa orang dengan kediaman berbeda, Penggugat diberikan hak opsional memilih salah satu wilayah hukum Tergugat.</p>
+            </div>
+            <div class="legal-card" style="padding: 20px;">
+                <h3 style="font-size: 16px;">Forum Rei Sitae</h3>
+                <p>Khusus sengketa benda tidak bergerak (tanah/bangunan), gugatan wajib diajukan di tempat objek sengketa tersebut berada secara fisik.</p>
+            </div>
+            <div class="legal-card" style="padding: 20px;">
+                <h3 style="font-size: 16px;">Gugatan Cerai Cerai-Gugat</h3>
+                <p>Ketentuan lex specialis hukum acara keluarga: gugatan diajukan di kediaman hukum istri, kecuali istri meninggalkan tempat tinggal bersama tanpa izin.</p>
+            </div>
+            <div class="legal-card" style="padding: 20px;">
+                <h3 style="font-size: 16px;">Tempat Tinggal Gaib</h3>
+                <p>Apabila tempat tinggal Tergugat secara faktual tidak diketahui, perkara dapat diajukan di wilayah kediaman hukum Penggugat.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 8: SECTION 3 -->
+<div class="slide-container" id="slide8">
+    <div class="section-title-layout">
+        <p>Bagian Ketiga</p>
+        <h2>Kompetensi Absolut</h2>
+        <div class="ornament"></div>
+        <p style="font-size: 14px; color: var(--gold-base);">Kekuasaan Mutlak & Analisis Materiil Perkara</p>
+    </div>
+</div>
+
+<!-- SLIDE 9: WEWENANG ABSOLUT UTAMA -->
+<div class="slide-container" id="slide9">
+    <h2 class="slide-title">Kekuasaan Mutlak Peradilan Agama<span class="slide-num">09</span></h2>
+    <div class="content-area">
+        <p style="margin-bottom: 30px; font-size: 18px;">Berdasarkan kodifikasi <strong>Pasal 49 Undang-Undang Nomor 3 Tahun 2006</strong> tentang Perubahan atas UU No. 7 Tahun 1989, kompetensi absolut mencakup perkara perdata tertentu:</p>
+        <div class="table-frame">
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Klaster Sengketa</th>
+                        <th style="width: 45%;">Objek Materiil Perkara</th>
+                        <th style="width: 30%;">Keterangan & Implikasi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Perkawinan Islam</strong></td>
+                        <td>Izin poligami, dispensasi nikah, itsbat, cerai talak/gugat, hadhanah, harta bersama.</td>
+                        <td>Mengikat subjek hukum Muslim, merujuk penuh pada KHI.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Kewarisan & Wasiat</strong></td>
+                        <td>Penentuan ahli waris, penentuan harta peninggalan, eksekusi pembagian bagian waris.</td>
+                        <td>Peralihan harta benda berdasarkan kaidah kewarisan Islam.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hibah, Wakaf, Shadaqah</strong></td>
+                        <td>Sengketa penyerahan hak milik sukarela, pengelolaan tanah wakaf oleh Nazhir.</td>
+                        <td>Bersifat mengikat demi kemaslahatan sosial umat keagamaan.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ekonomi Syariah</strong></td>
+                        <td>Sengketa perbankan syariah, asuransi, reksadana, pegadaian, bisnis, dan mikrokeuangan.</td>
+                        <td>Yurisdiksi terluas pasca amandemen legislasi hukum.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 10: EKONOMI SYARIAH (BLEED RIGHT) -->
+<div class="slide-container bleed-layout" id="slide10">
+    <div class="side-content">
+        <h2 style="font-size: 36px; color: var(--gold-base); margin-bottom: 25px; font-family: 'Cinzel';">Ekonomi Syariah</h2>
+        <p style="color: var(--gold-champagne); font-size: 18px; margin-bottom: 20px; font-weight: 500;">Puncak Evolusi Kewenangan Absolut Peradilan Agama</p>
+        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 25px;">
+            Amandemen UU No. 3 Tahun 2006 menegaskan pengalihan mutlak sengketa akad atau transaksi bisnis berbasis syariah dari Peradilan Umum ke Peradilan Agama.
+        </p>
+        <ul class="doctrinal-list" style="font-size: 14px;">
+            <li><strong>Peraturan Mahkamah Agung Nomor 14 Tahun 2016</strong> memberikan kepastian hukum formal mengenai tata cara penyelesaian perkara ekonomi syariah tanpa dualisme peradilan.</li>
+            <li>Mencakup subjek hukum badan hukum (*corporate*) yang mengikatkan diri pada klausul kontrak syariah.</li>
+        </ul>
+    </div>
+    <div class="side-image">
+        <img src="https://www.sg-berjangka.com/api/portalnews-media/uploads/1771302522_goldanalisis4.jpg" alt="Grafik Bisnis Emas Abstrak">
+    </div>
+</div>
+
+<!-- SLIDE 11: EVOLUSI LEGISLASI -->
+<div class="slide-container" id="slide11">
+    <h2 class="slide-title">Lintasan Evolusi Legislasi Peradilan<span class="slide-num">11</span></h2>
+    <div class="content-area">
+        <p style="margin-bottom: 20px; text-align: center; color: var(--text-muted);">Transformasi yuridis menegaskan penguatan independensi kekuasaan kehakiman lingkungan Peradilan Agama.</p>
+        
+        <div class="timeline-container">
+            <div class="timeline-bar"></div>
+            
+            <div class="timeline-node">
+                <div class="timeline-point">I</div>
+                <h3 style="font-size: 16px; color: var(--gold-base); margin-bottom: 8px;">UU 7 / 1989</h3>
+                <p style="font-size: 12px; color: var(--text-muted);">Peletakan landasan struktur awal kemandirian lembaga peradilan agama yang terpisah.</p>
+            </div>
+
+            <div class="timeline-node">
+                <div class="timeline-point">II</div>
+                <h3 style="font-size: 16px; color: var(--gold-base); margin-bottom: 8px;">UU 3 / 2006</h3>
+                <p style="font-size: 12px; color: var(--text-muted);">Perluasan yurisdiksi absolut materiil secara revolusioner, mengadopsi ranah Ekonomi Syariah.</p>
+            </div>
+
+            <div class="timeline-node">
+                <div class="timeline-point">III</div>
+                <h3 style="font-size: 16px; color: var(--gold-base); margin-bottom: 8px;">UU 50 / 2009</h3>
+                <p style="font-size: 12px; color: var(--text-muted);">Restrukturisasi pengawasan hakim korps peradilan serta transparansi akuntabilitas publik.</p>
+            </div>
+
+            <div class="timeline-node">
+                <div class="timeline-point">IV</div>
+                <h3 style="font-size: 16px; color: var(--gold-base); margin-bottom: 8px;">Perma 14/16</h3>
+                <p style="font-size: 12px; color: var(--text-muted);">Penyediaan manual pedoman hukum acara formal guna penyelesaian sengketa bisnis kontemporer.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 12: CLOSING/Q&A -->
+<div class="slide-container" id="slide12">
+    <div class="title-layout">
+        <h2 style="font-size: 80px; color: var(--gold-champagne); letter-spacing: 4px; font-family: 'Cinzel'; font-weight: 700;">Terima Kasih</h2>
+        <p style="font-size: 18px; color: var(--gold-base); letter-spacing: 8px; text-transform: uppercase; margin-top: 15px; margin-bottom: 40px;">Sesi Tanya Jawab & Diskusi Doktrinal</p>
+        <div style="width: 200px; height: 1px; background: var(--gold-base); margin-bottom: 40px;"></div>
+        <p style="font-size: 12px; color: var(--text-muted); letter-spacing: 3px; text-transform: uppercase;">Fakultas Hukum • Hukum Acara Peradilan Agama • Universitas Islam Nusantara • 2026</p>
+    </div>
+</div>
+
+</body>
+</html>
